@@ -1,0 +1,13 @@
+{
+  "theme": "arena",
+  "brand": "守望    /    SENTINEL",
+  "title": "已发现疑似冲突",
+  "next": "值班教师接单",
+  "from": 0,
+  "steps": [
+    {"label":"发现异常","file":"focus.mp4","second":3.5},
+    {"label":"教师接单","file":"accept.mp4","second":0},
+    {"label":"到场处置","file":"receipt.mp4","second":1},
+    {"label":"历史取证","file":"archive.mp4","second":2}
+  ]
+}

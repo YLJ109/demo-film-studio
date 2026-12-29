@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目演示片导演与剪辑"
+  short_description: "参考溯光与守望，完成双端实录、闭环剪辑、动效、字幕、混音与成片验收"
+  default_prompt: "使用 $demo-film-studio 参考溯光与守望，按当前产品设计一条可验证的双端演示闭环，制作实录、字幕、动效和混音并检查交付质量。"
